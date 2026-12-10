@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f42b8ab808bc433c924d1555cf151c01, type: 3}
+  m_Name: AIConfiguration
+  m_EditorClassIdentifier: 
+  opponents:
+  - enabled: 1
+    aiName: AI Racer 1 (Easy)
+    carPrefab: {fileID: 1001, guid: 99ae3bd238aad14e76df57d59ac13c3f, type: 2}
+    gridPosition: 1
+    difficulty: 0
+    maxSpeedKmh: 100
+    acceleration: 1
+    braking: 1
+    steeringSensitivity: 1
+    laneOffset: -2.5
+    cornerSpeedFactor: 0.45
+    waypointPathIndex: 0
+    carColor: {r: 0.1, g: 0.3, b: 0.9, a: 1}
+  - enabled: 1
+    aiName: AI Racer 2 (Medium)
+    carPrefab: {fileID: 1001, guid: 99ae3bd238aad14e76df57d59ac13c3f, type: 2}
+    gridPosition: 2
+    difficulty: 1
+    maxSpeedKmh: 122
+    acceleration: 1
+    braking: 1
+    steeringSensitivity: 1
+    laneOffset: 2.5
+    cornerSpeedFactor: 0.52
+    waypointPathIndex: 0
+    carColor: {r: 0.95, g: 0.8, b: 0.1, a: 1}
+  - enabled: 1
+    aiName: AI Racer 3 (Hard)
+    carPrefab: {fileID: 1001, guid: 99ae3bd238aad14e76df57d59ac13c3f, type: 2}
+    gridPosition: 3
+    difficulty: 2
+    maxSpeedKmh: 142
+    acceleration: 1
+    braking: 1
+    steeringSensitivity: 1
+    laneOffset: 0
+    cornerSpeedFactor: 0.6
+    waypointPathIndex: 0
+    carColor: {r: 0.55, g: 0.15, b: 0.8, a: 1}

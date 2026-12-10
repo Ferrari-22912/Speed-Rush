@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccaf10b8f5b145ebaf15f498cb049777, type: 3}
+  m_Name: AudioConfiguration
+  m_EditorClassIdentifier: 
+  backgroundMusic: {fileID: 8300000, guid: 955a43b10b2d45f09eff1b9d564ccff5, type: 3}
+  defaultMusicVolume: 0.5
+  musicVolumeScale: 0.5
+  engineClip: {fileID: 8300000, guid: f839d833004eb6ac3ce80033e98f9db0, type: 3}
+  driftClip: {fileID: 8300000, guid: 05b94744a658ff1c1d6f9651fa20db10, type: 3}
+  collisionClip: {fileID: 8300000, guid: aee45d00c9d1c4c1864e73c61e209d72, type: 3}
+  countdownBeepClip: {fileID: 8300000, guid: fb15f2feb86bfc655e584c846d44864d, type: 3}
+  goClip: {fileID: 8300000, guid: 181e737a36d203942ba9785bf9871747, type: 3}
+  checkpointClip: {fileID: 8300000, guid: f8a0da931cd67136ab9381dd8cd77b38, type: 3}
+  pickupClip: {fileID: 8300000, guid: e35c630b74c3b8a56c3049da6d598450, type: 3}
+  winClip: {fileID: 8300000, guid: 7751eedf38c8c28a55103890f271d7d2, type: 3}
+  loseClip: {fileID: 8300000, guid: dcd0c66f3c22689c55e3f639ba0ad2f1, type: 3}
+  clickClip: {fileID: 8300000, guid: 5bb6270e2761199796b870aa697ae196, type: 3}
+  defaultSfxVolume: 0.8
+  checkpointVolume: 0.6
+  minorCollisionVolume: 0.6
+  majorCollisionVolume: 1
+  playerEngineVolume: 0.35
+  aiEngineVolume: 0.18
+  playerDriftVolume: 0.35
+  aiDriftVolume: 0.2
+  idleEngineFactor: 0.5
+  enginePitchMin: 0.7
+  enginePitchMax: 2.4
+  driftFadeSpeed: 4
