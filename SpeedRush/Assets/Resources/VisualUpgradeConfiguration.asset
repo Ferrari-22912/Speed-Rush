@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e3a9c14b6f24d0e8a5c2b7d91f03e58, type: 3}
+  m_Name: VisualUpgradeConfiguration
+  m_EditorClassIdentifier: 
+  carNightEmission: 0.45
+  carNightFill: 0.22
+  nightBlendSpeed: 2
+  headlightsEnabled: 1
+  headlightIntensity: 4.5
+  headlightRange: 45
+  headlightAngle: 55
+  headlightColor: {r: 1, g: 0.96, b: 0.88, a: 1}
+  headlightShadows: 0
+  headlightHeight: 0.62
+  rearLightIntensity: 1.2
+  brakeLightIntensity: 3.5
+  rearLightFadeSpeed: 8
+  rearLightColor: {r: 1, g: 0.08, b: 0.06, a: 1}
+  brakeLightPointLight: 1
+  brakeLightPointRange: 8
+  brakeLightPointIntensity: 2.5
+  streetLightSpacing: 2
+  streetLightHeight: 6.5
+  streetLightIntensity: 3.5
+  streetLightRange: 30
+  streetLightColor: {r: 1, g: 0.86, b: 0.6, a: 1}
+  streetLightShadows: 0
+  streetLightsBothSides: 1
+  treeSpacing: 4
+  roadClearance: 8
+  treeScale: 1
+  vegetationEnabled: 1
+  realtimeBuildingLights: 1
+  maxRealtimeBuildingLights: 14
+  buildingLightIntensity: 7
+  buildingLightRange: 34
+  buildingLightColor: {r: 1, g: 0.82, b: 0.55, a: 1}
+  maxRealtimeStreetLights: 14
+  nightShadowDistance: 60
+  realtimeStreetLights: 1
+  nightRoadBrightness: 1.9
+  previewRotationSpeed: 22
+  previewTransitionDuration: 0.45
+  previewLightIntensity: 1.3
+  previewLightColor: {r: 0.85, g: 0.9, b: 1, a: 1}
+  statBarColor: {r: 0.3, g: 0.95, b: 1, a: 1}
+  applyVehicleStats: 0
+  maxStatInfluence: 0.15
+  importedCarModelPrefab: {fileID: 0}
+  importedModelIncludesWheels: 0
+  importedModelScale: 1
